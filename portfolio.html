@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Rajput | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f3f4f6; color: #222; }
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white; text-align: center; padding: 50px 20px;
+    }
+    header h1 { font-size: 42px; }
+    header p { margin-top: 10px; font-size: 18px; }
+    nav {
+      background: #111827; padding: 15px; text-align: center;
+      position: sticky; top: 0;
+    }
+    nav a {
+      color: white; text-decoration: none; margin: 0 20px; font-weight: bold;
+    }
+    section {
+      max-width: 1000px; margin: 30px auto; background: white;
+      padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 { color: #2563eb; margin-bottom: 15px; }
+    ul li { margin: 8px 0; }
+    .project-card {
+      border: 1px solid #ddd; padding: 20px; border-radius: 10px; margin-bottom: 15px;
+      transition: transform 0.3s;
+    }
+    .project-card:hover { transform: scale(1.03); }
+    button {
+      background: #2563eb; color: white; border: none; padding: 12px 20px;
+      border-radius: 8px; cursor: pointer; margin-top: 15px;
+    }
+    button:hover { background: #1e40af; }
+    footer {
+      text-align: center; padding: 20px; background: #111827; color: white; margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aditya Rajput</h1>
+    <p>Java Developer | Android Developer | B.Tech CSE Student</p>
+    <p>Email: adityaraj887172@gmail.com</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Passionate software developer focused on Java, Android development, and database-driven applications. I enjoy building real-world projects and improving my coding skills every day.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>Android Studio</li>
+      <li>MySQL</li>
+      <li>JDBC</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Employee Management System</h3>
+      <p>Built using Java Swing and MySQL with add, update, delete, and search employee features.</p>
+    </div>
+    <div class="project-card">
+      <h3>Android Application</h3>
+      <p>Developed in Android Studio demonstrating native Android development skills.</p>
+    </div>
+    <button onclick="showMessage()">Contact Me</button>
+    <p id="msg"></p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li>B.Tech (CSE), Galgotias University — 2023–2027 | CGPA: 7.0</li>
+      <li>Senior Secondary, Sandipani Public H.S. School — 68%</li>
+      <li>Matriculation, Servodaya High School — 82.6%</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 Aditya Rajput | Portfolio Website</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById('msg').innerText = 'Email: adityaraj887172@gmail.com';
+    }
+  </script>
+</body>
+</html>
